@@ -7,32 +7,29 @@
   <link rel="stylesheet" href="fortune.css" />
 </head>
 <body>
-  <header>
-    <h1>✨ Motivational Fortune Generator ✨</h1>
-  </header>
+  <main class="wrap">
+    <h1>✨ Fortune Generator</h1>
 
-  <main>
-    <div class="fortune-container">
+    <section class="panel">
       <div id="fortuneBox" class="fortune-box">
-        <p id="fortuneText"></p>
+        <p id="fortuneText" class="fortune">Loading…</p>
         <p id="fortuneSource" class="source"></p>
       </div>
 
-      <div class="button-group">
-        <button id="btnNew">New Quote</button>
-        <button id="btnFont">Font Color</button>
-        <button id="btnBg">Background</button>
-        <button id="btnBorder">Border</button>
-        <button id="btnFontStyle">Font Style</button>
+      <div class="btns">
+        <button id="btnThemeA" class="btn green">Green</button>
+        <button id="btnThemeB" class="btn yellow">Yellow</button>
+        <button id="btnThemeC" class="btn blue">Blue</button>
+        <button id="btnThemeD" class="btn orange">Orange</button>
       </div>
-    </div>
+
+      <p class="hint">
+        Each button applies a new color theme and updates the quote, font, background,
+        border, and style together.
+      </p>
+    </section>
   </main>
 
-  <footer>
-    <p>© 2025 CSE391 | JavaScript Assignment 2</p>
-  </footer>
-
-  <!-- keep the script LAST so all elements exist before JS runs -->
   <script src="fortune.js"></script>
 </body>
 </html>
